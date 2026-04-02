@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #050510;
+    /* Deep dark blue */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    user-select: none;
+}
+
+#ui {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#crosshair {
+    position: absolute;
+    color: #00ffcc;
+    font-size: 30px;
+    font-weight: 300;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+#score {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    color: #ff0055;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055;
+    letter-spacing: 2px;
+}
+
+#instructions {
+    background: rgba(10, 10, 20, 0.85);
+    color: #fff;
+    padding: 50px 80px;
+    border: 2px solid #00ffcc;
+    border-radius: 15px;
+    text-align: center;
+    pointer-events: auto;
+    cursor: pointer;
+    box-shadow: 0 0 30px rgba(0, 255, 204, 0.5), inset 0 0 20px rgba(0, 255, 204, 0.2);
+    backdrop-filter: blur(5px);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#instructions:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 40px rgba(0, 255, 204, 0.8), inset 0 0 30px rgba(0, 255, 204, 0.4);
+}
+
+#instructions h1 {
+    color: #00ffcc;
+    margin-top: 0;
+    font-size: 3rem;
+    text-shadow: 0 0 15px #00ffcc;
+    letter-spacing: 4px;
+}
+
+#instructions p {
+    font-size: 1.2rem;
+    color: #ccc;
+    margin: 10px 0;
+}
